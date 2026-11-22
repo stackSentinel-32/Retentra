@@ -1,0 +1,10 @@
+column,min,max,negative_n,zero_n,interpretation
+rev_Mean,-6.1675,3843.2625,5,10,review negatives
+totmrc_Mean,-26.915,409.99,21,263,review negatives
+ovrrev_Mean,0,1102.4,0,34011,review negatives
+mou_Mean,0,12206.75,0,1289,review negatives
+eqpdays,-5,1823,113,27,review negatives
+attempt_Mean,0,2289,0,6596,review negatives
+drop_blk_Mean,0,489.6666667,0,9528,review negatives
+change_rev,-1107.74,9963.6575,44978,8605,signed change
+change_mou,-3875,31219.25,42957,1395,signed change

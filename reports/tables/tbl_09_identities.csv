@@ -1,0 +1,4 @@
+total,parts,complete_n,exact_n,beyond_tolerance_n,max_abs_difference
+drop_blk_Mean,drop_vce_Mean + drop_dat_Mean + blck_vce_Mean + blck_dat_Mean,100000,62674,0,7.000002711e-08
+attempt_Mean,plcd_vce_Mean + plcd_dat_Mean,100000,88068,0,6.699999631e-07
+complete_Mean,comp_vce_Mean + comp_dat_Mean,100000,89344,0,6.669999948e-07

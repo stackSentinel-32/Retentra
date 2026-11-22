@@ -1,0 +1,101 @@
+column,timing,verified
+uniqsubs,unknown,False
+actvsubs,unknown,False
+new_cell,unknown,False
+crclscod,unknown,False
+asl_flag,unknown,False
+totcalls,unknown,False
+totmou,unknown,False
+totrev,unknown,False
+adjrev,unknown,False
+adjmou,unknown,False
+adjqty,unknown,False
+avgrev,unknown,False
+avgmou,unknown,False
+avgqty,unknown,False
+avg3mou,unknown,False
+avg3qty,unknown,False
+avg3rev,unknown,False
+avg6mou,unknown,False
+avg6qty,unknown,False
+avg6rev,unknown,False
+prizm_social_one,unknown,False
+area,unknown,False
+dualband,unknown,False
+refurb_new,unknown,False
+hnd_price,unknown,False
+phones,unknown,False
+models,unknown,False
+hnd_webcap,unknown,False
+truck,unknown,False
+rv,unknown,False
+ownrent,unknown,False
+lor,unknown,False
+dwlltype,unknown,False
+marital,unknown,False
+adults,unknown,False
+infobase,unknown,False
+income,unknown,False
+numbcars,unknown,False
+HHstatin,unknown,False
+dwllsize,unknown,False
+forgntvl,unknown,False
+ethnic,unknown,False
+kid0_2,unknown,False
+kid3_5,unknown,False
+kid6_10,unknown,False
+kid11_15,unknown,False
+kid16_17,unknown,False
+creditcd,unknown,False
+eqpdays,unknown,False
+Customer_ID,unknown,False
+rev_Mean,Assumed pre-snapshot (A5); window unknown,False
+mou_Mean,Assumed pre-snapshot (A5); window unknown,False
+totmrc_Mean,Assumed pre-snapshot (A5); window unknown,False
+da_Mean,Assumed pre-snapshot (A5); window unknown,False
+ovrmou_Mean,Assumed pre-snapshot (A5); window unknown,False
+ovrrev_Mean,Assumed pre-snapshot (A5); window unknown,False
+vceovr_Mean,Assumed pre-snapshot (A5); window unknown,False
+datovr_Mean,Assumed pre-snapshot (A5); window unknown,False
+roam_Mean,Assumed pre-snapshot (A5); window unknown,False
+change_mou,unknown,False
+change_rev,unknown,False
+drop_vce_Mean,Assumed pre-snapshot (A5); window unknown,False
+drop_dat_Mean,Assumed pre-snapshot (A5); window unknown,False
+blck_vce_Mean,Assumed pre-snapshot (A5); window unknown,False
+blck_dat_Mean,Assumed pre-snapshot (A5); window unknown,False
+unan_vce_Mean,Assumed pre-snapshot (A5); window unknown,False
+unan_dat_Mean,Assumed pre-snapshot (A5); window unknown,False
+plcd_vce_Mean,Assumed pre-snapshot (A5); window unknown,False
+plcd_dat_Mean,Assumed pre-snapshot (A5); window unknown,False
+recv_vce_Mean,Assumed pre-snapshot (A5); window unknown,False
+recv_sms_Mean,Assumed pre-snapshot (A5); window unknown,False
+comp_vce_Mean,Assumed pre-snapshot (A5); window unknown,False
+comp_dat_Mean,Assumed pre-snapshot (A5); window unknown,False
+custcare_Mean,Assumed pre-snapshot (A5); window unknown,False
+ccrndmou_Mean,Assumed pre-snapshot (A5); window unknown,False
+cc_mou_Mean,Assumed pre-snapshot (A5); window unknown,False
+inonemin_Mean,Assumed pre-snapshot (A5); window unknown,False
+threeway_Mean,Assumed pre-snapshot (A5); window unknown,False
+mou_cvce_Mean,Assumed pre-snapshot (A5); window unknown,False
+mou_cdat_Mean,Assumed pre-snapshot (A5); window unknown,False
+mou_rvce_Mean,Assumed pre-snapshot (A5); window unknown,False
+owylis_vce_Mean,Assumed pre-snapshot (A5); window unknown,False
+mouowylisv_Mean,Assumed pre-snapshot (A5); window unknown,False
+iwylis_vce_Mean,Assumed pre-snapshot (A5); window unknown,False
+mouiwylisv_Mean,Assumed pre-snapshot (A5); window unknown,False
+peak_vce_Mean,Assumed pre-snapshot (A5); window unknown,False
+peak_dat_Mean,Assumed pre-snapshot (A5); window unknown,False
+mou_peav_Mean,Assumed pre-snapshot (A5); window unknown,False
+mou_pead_Mean,Assumed pre-snapshot (A5); window unknown,False
+opk_vce_Mean,Assumed pre-snapshot (A5); window unknown,False
+opk_dat_Mean,Assumed pre-snapshot (A5); window unknown,False
+mou_opkv_Mean,Assumed pre-snapshot (A5); window unknown,False
+mou_opkd_Mean,Assumed pre-snapshot (A5); window unknown,False
+drop_blk_Mean,Assumed pre-snapshot (A5); window unknown,False
+attempt_Mean,Assumed pre-snapshot (A5); window unknown,False
+complete_Mean,Assumed pre-snapshot (A5); window unknown,False
+callfwdv_Mean,Assumed pre-snapshot (A5); window unknown,False
+callwait_Mean,Assumed pre-snapshot (A5); window unknown,False
+churn,"Assumed post-snapshot (31-60 days, A5)",False
+months,unknown,False

@@ -1,0 +1,22 @@
+id,scope,pi,customer_share,unknown_scope_share,revenue_share,or,or_lo,or_hi,group_rate,rest_rate,monthly_usd_at_risk_per_100k,target_and_timing,limitation
+O1,all subscribers,0.009,1,0,1,,,,0.009,,52483.45718,churn; assumed post-snapshot A5,OOF discrimination and offer response pending
+O1,all subscribers,0.018,1,0,1,,,,0.018,,104966.9144,churn; assumed post-snapshot A5,OOF discrimination and offer response pending
+O1,all subscribers,0.027,1,0,1,,,,0.027,,157450.3716,churn; assumed post-snapshot A5,OOF discrimination and offer response pending
+O2,eqpdays > 365,0.009,0.405282139,2.456009913e-05,0.3434188253,1.479518185,1.438696969,1.521497652,0.01112913925,0.007549368105,22545.55429,churn; assumed post-snapshot A5,E6 adjusted association; subsidy unknown
+O2,eqpdays > 365,0.018,0.4061528778,2.433705081e-05,0.344187471,1.479518185,1.438696969,1.521497652,0.02221055966,0.01512087023,45091.10857,churn; assumed post-snapshot A5,E6 adjusted association; subsidy unknown
+O2,eqpdays > 365,0.027,0.4070236165,2.411400248e-05,0.3449563651,1.479518185,1.438696969,1.521497652,0.03324456748,0.02271460387,67636.66286,churn; assumed post-snapshot A5,E6 adjusted association; subsidy unknown
+O3,ovrrev_Mean > 0,0.009,0.5673086486,0.002280820219,0.6810063722,1.040281458,1.011480706,1.069902279,0.009125719544,0.008775457166,36801.7392,churn; assumed post-snapshot A5,E11; foregone overage revenue
+O3,ovrrev_Mean > 0,0.018,0.5673806181,0.002306374019,0.6811865892,1.040281458,1.011480706,1.069902279,0.01824912398,0.01755489196,73603.4784,churn; assumed post-snapshot A5,E11; foregone overage revenue
+O3,ovrrev_Mean > 0,0.027,0.5674525876,0.002331927819,0.6813668644,1.040281458,1.011480706,1.069902279,0.02737021419,0.02633830707,110405.2176,churn; assumed post-snapshot A5,E11; foregone overage revenue
+O4,failure ratio > 0.13883,0.009,0.0928506045,0.06987324805,0.0879859532,1.223989094,1.168406405,1.282215928,0.01046060658,0.008562714816,5288.283158,churn by area; assumed post-snapshot A5,E9/E12; intervention cost and ownership unknown
+O4,failure ratio > 0.13883,0.018,0.09298745435,0.07010585173,0.08809992653,1.223989094,1.168406405,1.282215928,0.02089042336,0.01713298967,10576.56632,churn by area; assumed post-snapshot A5,E9/E12; intervention cost and ownership unknown
+O4,failure ratio > 0.13883,0.027,0.0931243042,0.07033845541,0.0882139367,1.223989094,1.168406405,1.282215928,0.03128958609,0.02571083459,15864.84947,churn by area; assumed post-snapshot A5,E9/E12; intervention cost and ownership unknown
+O5,custcare_Mean > 0,0.009,0.4666296409,0,0.5573702624,0.8225119678,0.7998513435,0.8458145912,0.008079239466,0.009805545621,26872.51221,churn; assumed post-snapshot A5,E10; care demand may reflect other factors
+O5,custcare_Mean > 0,0.018,0.4661960847,0,0.5569656544,0.8225119678,0.7998513435,0.8458145912,0.0161735061,0.01959516309,53745.02441,churn; assumed post-snapshot A5,E10; care demand may reflect other factors
+O5,custcare_Mean > 0,0.027,0.4657625285,0,0.5565609157,0.8225119678,0.7998513435,0.8458145912,0.02428284187,0.02936889119,80617.53662,churn; assumed post-snapshot A5,E10; care demand may reflect other factors
+O6,change_rev <= -26.812,0.009,0.09945654461,0.004348271477,0.1786631771,1.139177174,1.088733294,1.191958251,0.01000544702,0.008793796851,10188.08242,future decline unavailable; existing change window unknown,E8; earlier-only measurement unavailable
+O6,change_rev <= -26.812,0.018,0.09955745105,0.004433841591,0.1788010755,1.139177174,1.088733294,1.191958251,0.019990612,0.01759125402,20376.16484,future decline unavailable; existing change window unknown,E8; earlier-only measurement unavailable
+O6,change_rev <= -26.812,0.027,0.0996583575,0.004519411705,0.1789390184,1.139177174,1.088733294,1.191958251,0.02995555655,0.02639237378,30564.24726,future decline unavailable; existing change window unknown,E8; earlier-only measurement unavailable
+O7,all subscribers,0.009,1,0,1,,,,0.009,,52483.45718,clustering; no post-snapshot target,E2; segment stability untested
+O7,all subscribers,0.018,1,0,1,,,,0.018,,104966.9144,clustering; no post-snapshot target,E2; segment stability untested
+O7,all subscribers,0.027,1,0,1,,,,0.027,,157450.3716,clustering; no post-snapshot target,E2; segment stability untested

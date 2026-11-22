@@ -1,0 +1,101 @@
+column,source,description,documentation,measurement_window
+uniqsubs,Client.csv,Number of unique subscribers in the household,ENG_Company _A_ Dataset Overview.docx,unresolved
+actvsubs,Client.csv,Number of active subscribers in household,ENG_Company _A_ Dataset Overview.docx,unresolved
+new_cell,Client.csv,New cell phone user,ENG_Company _A_ Dataset Overview.docx,unresolved
+crclscod,Client.csv,Credit class code,ENG_Company _A_ Dataset Overview.docx,unresolved
+asl_flag,Client.csv,Account spending limit,ENG_Company _A_ Dataset Overview.docx,unresolved
+totcalls,Client.csv,Total number of calls over the life of the customer,ENG_Company _A_ Dataset Overview.docx,unresolved
+totmou,Client.csv,Total minutes of use over the life of the customer,ENG_Company _A_ Dataset Overview.docx,unresolved
+totrev,Client.csv,Total revenue,ENG_Company _A_ Dataset Overview.docx,unresolved
+adjrev,Client.csv,Billing adjusted total revenue over the life of the customer,ENG_Company _A_ Dataset Overview.docx,unresolved
+adjmou,Client.csv,Billing adjusted total minutes of use over the life of the customer,ENG_Company _A_ Dataset Overview.docx,unresolved
+adjqty,Client.csv,Billing adjusted total number of calls over the life of the customer,ENG_Company _A_ Dataset Overview.docx,unresolved
+avgrev,Client.csv,Average monthly revenue over the life of the customer,ENG_Company _A_ Dataset Overview.docx,unresolved
+avgmou,Client.csv,Average monthly minutes of use over the life of the customer,ENG_Company _A_ Dataset Overview.docx,unresolved
+avgqty,Client.csv,Average monthly number of calls over the life of the customer,ENG_Company _A_ Dataset Overview.docx,unresolved
+avg3mou,Client.csv,Average monthly minutes of use over the previous three months,ENG_Company _A_ Dataset Overview.docx,previous 3 months relative to observation
+avg3qty,Client.csv,Average monthly number of calls over the previous three months,ENG_Company _A_ Dataset Overview.docx,previous 3 months relative to observation
+avg3rev,Client.csv,Average monthly revenue over the previous three months,ENG_Company _A_ Dataset Overview.docx,previous 3 months relative to observation
+avg6mou,Client.csv,Average monthly minutes of use over the previous six months,ENG_Company _A_ Dataset Overview.docx,previous 6 months relative to observation
+avg6qty,Client.csv,Average monthly number of calls over the previous six months,ENG_Company _A_ Dataset Overview.docx,previous 6 months relative to observation
+avg6rev,Client.csv,Average monthly revenue over the previous six months,ENG_Company _A_ Dataset Overview.docx,previous 6 months relative to observation
+prizm_social_one,Client.csv,Social group letter only,ENG_Company _A_ Dataset Overview.docx,unresolved
+area,Client.csv,Geogrpahic area,ENG_Company _A_ Dataset Overview.docx,unresolved
+dualband,Client.csv,Dualband,ENG_Company _A_ Dataset Overview.docx,unresolved
+refurb_new,Client.csv,Handset: refurbished or new,ENG_Company _A_ Dataset Overview.docx,unresolved
+hnd_price,Client.csv,Current handset price,ENG_Company _A_ Dataset Overview.docx,current equipment or accrued tenure at observation (interpretation)
+phones,Client.csv,Number of handsets issued,ENG_Company _A_ Dataset Overview.docx,unresolved
+models,Client.csv,Number of models issued,ENG_Company _A_ Dataset Overview.docx,unresolved
+hnd_webcap,Client.csv,Handset web capability,ENG_Company _A_ Dataset Overview.docx,unresolved
+truck,Client.csv,Truck indicator,ENG_Company _A_ Dataset Overview.docx,unresolved
+rv,Client.csv,RV indicator,ENG_Company _A_ Dataset Overview.docx,unresolved
+ownrent,Client.csv,Home owner/renter status,ENG_Company _A_ Dataset Overview.docx,unresolved
+lor,Client.csv,Length of residence,ENG_Company _A_ Dataset Overview.docx,unresolved
+dwlltype,Client.csv,Dwelling Unit type,ENG_Company _A_ Dataset Overview.docx,unresolved
+marital,Client.csv,Marital Status,ENG_Company _A_ Dataset Overview.docx,unresolved
+adults,Client.csv,Number of adults in household,ENG_Company _A_ Dataset Overview.docx,unresolved
+infobase,Client.csv,InfoBase match,ENG_Company _A_ Dataset Overview.docx,unresolved
+income,Client.csv,Estimated income,ENG_Company _A_ Dataset Overview.docx,unresolved
+numbcars,Client.csv,Known number of vehicles,ENG_Company _A_ Dataset Overview.docx,unresolved
+HHstatin,Client.csv,Premier household status indicator,ENG_Company _A_ Dataset Overview.docx,unresolved
+dwllsize,Client.csv,Dwelling size,ENG_Company _A_ Dataset Overview.docx,unresolved
+forgntvl,Client.csv,Foreign travel dummy variable,ENG_Company _A_ Dataset Overview.docx,unresolved
+ethnic,Client.csv,Ethnicity roll-up code,ENG_Company _A_ Dataset Overview.docx,unresolved
+kid0_2,Client.csv,Child 0 - 2 years of age in household,ENG_Company _A_ Dataset Overview.docx,unresolved
+kid3_5,Client.csv,Child 3 - 5 years of age in household,ENG_Company _A_ Dataset Overview.docx,unresolved
+kid6_10,Client.csv,Child 6 - 10 years of age in household,ENG_Company _A_ Dataset Overview.docx,unresolved
+kid11_15,Client.csv,Child 11 - 15 years of age in household,ENG_Company _A_ Dataset Overview.docx,unresolved
+kid16_17,Client.csv,Child 16 - 17 years of age in household,ENG_Company _A_ Dataset Overview.docx,unresolved
+creditcd,Client.csv,Credit card indicator,ENG_Company _A_ Dataset Overview.docx,unresolved
+eqpdays,Client.csv,Number of days (age) of current equipment,ENG_Company _A_ Dataset Overview.docx,current equipment or accrued tenure at observation (interpretation)
+Customer_ID,Client.csv + Record.csv,unknown,ENG_Company _A_ Dataset Overview.docx,unresolved
+rev_Mean,Record.csv,Mean monthly revenue (charge amount),ENG_Company _A_ Dataset Overview.docx,unresolved
+mou_Mean,Record.csv,Mean number of monthly minutes of use,ENG_Company _A_ Dataset Overview.docx,unresolved
+totmrc_Mean,Record.csv,Mean total monthly recurring charge,ENG_Company _A_ Dataset Overview.docx,unresolved
+da_Mean,Record.csv,Mean number of directory assisted calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+ovrmou_Mean,Record.csv,Mean overage minutes of use,ENG_Company _A_ Dataset Overview.docx,unresolved
+ovrrev_Mean,Record.csv,Mean overage revenue,ENG_Company _A_ Dataset Overview.docx,unresolved
+vceovr_Mean,Record.csv,Mean revenue of voice overage,ENG_Company _A_ Dataset Overview.docx,unresolved
+datovr_Mean,Record.csv,Mean revenue of data overage,ENG_Company _A_ Dataset Overview.docx,unresolved
+roam_Mean,Record.csv,Mean number of roaming calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+change_mou,Record.csv,Percentage change in monthly minutes of use vs previous three month average,ENG_Company _A_ Dataset Overview.docx,unresolved
+change_rev,Record.csv,Percentage change in monthly revenue vs previous three month average,ENG_Company _A_ Dataset Overview.docx,unresolved
+drop_vce_Mean,Record.csv,Mean number of dropped (failed) voice calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+drop_dat_Mean,Record.csv,Mean number of dropped (failed) data calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+blck_vce_Mean,Record.csv,Mean number of blocked (failed) voice calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+blck_dat_Mean,Record.csv,Mean number of blocked (failed) data calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+unan_vce_Mean,Record.csv,Mean number of unanswered voice calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+unan_dat_Mean,Record.csv,Mean number of unanswered data calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+plcd_vce_Mean,Record.csv,Mean number of attempted voice calls placed,ENG_Company _A_ Dataset Overview.docx,unresolved
+plcd_dat_Mean,Record.csv,Mean number of attempted data calls placed,ENG_Company _A_ Dataset Overview.docx,unresolved
+recv_vce_Mean,Record.csv,Mean number of received voice calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+recv_sms_Mean,Record.csv,unknown,ENG_Company _A_ Dataset Overview.docx,unresolved
+comp_vce_Mean,Record.csv,Mean number of completed voice calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+comp_dat_Mean,Record.csv,Mean number of completed data calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+custcare_Mean,Record.csv,Mean number of customer care calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+ccrndmou_Mean,Record.csv,Mean rounded minutes of use of customer care calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+cc_mou_Mean,Record.csv,Mean unrounded minutes of use of customer care (see CUSTCARE_MEAN) calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+inonemin_Mean,Record.csv,Mean number of inbound calls less than one minute,ENG_Company _A_ Dataset Overview.docx,unresolved
+threeway_Mean,Record.csv,Mean number of three way calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+mou_cvce_Mean,Record.csv,Mean unrounded minutes of use of completed voice calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+mou_cdat_Mean,Record.csv,Mean unrounded minutes of use of completed data calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+mou_rvce_Mean,Record.csv,Mean unrounded minutes of use of received voice calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+owylis_vce_Mean,Record.csv,Mean number of outbound wireless to wireless voice calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+mouowylisv_Mean,Record.csv,Mean unrounded minutes of use of outbound wireless to wireless voice calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+iwylis_vce_Mean,Record.csv,unknown,ENG_Company _A_ Dataset Overview.docx,unresolved
+mouiwylisv_Mean,Record.csv,Mean unrounded minutes of use of inbound wireless to wireless voice calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+peak_vce_Mean,Record.csv,Mean number of inbound and outbound peak voice calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+peak_dat_Mean,Record.csv,Mean number of peak data calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+mou_peav_Mean,Record.csv,Mean unrounded minutes of use of peak voice calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+mou_pead_Mean,Record.csv,Mean unrounded minutes of use of peak data calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+opk_vce_Mean,Record.csv,Mean number of off-peak voice calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+opk_dat_Mean,Record.csv,Mean number of off-peak data calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+mou_opkv_Mean,Record.csv,Mean unrounded minutes of use of off-peak voice calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+mou_opkd_Mean,Record.csv,Mean unrounded minutes of use of off-peak data calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+drop_blk_Mean,Record.csv,Mean number of dropped or blocked calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+attempt_Mean,Record.csv,Mean number of attempted calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+complete_Mean,Record.csv,Mean number of completed calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+callfwdv_Mean,Record.csv,Mean number of call forwarding calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+callwait_Mean,Record.csv,Mean number of call waiting calls,ENG_Company _A_ Dataset Overview.docx,unresolved
+churn,Record.csv,Instance of churn between 31-60 days after observation date,ENG_Company _A_ Dataset Overview.docx,31-60 days after observation
+months,Record.csv,Total number of months in service,ENG_Company _A_ Dataset Overview.docx,current equipment or accrued tenure at observation (interpretation)

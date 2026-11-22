@@ -1,0 +1,57 @@
+{
+  "bootstrap_replicates": 1000,
+  "config_sha256": "3df1d9da24ae8feb4c3ab6f98487ad449f7189a04480bc8f58615038341d5fe5",
+  "early_stopping_rounds": 50,
+  "features": [
+    "eqpdays",
+    "months",
+    "hnd_price",
+    "avg3mou",
+    "avg3qty",
+    "avg3rev",
+    "avg6mou",
+    "avg6qty",
+    "avg6rev",
+    "equipment_age_invalid",
+    "dev_age_vs_tenure",
+    "usage_trend_3v6",
+    "contract_window",
+    "history6_missing"
+  ],
+  "fold_sha256": "f73422db9f9ee158447d729ea699c669682d56393d601649b0c4430f398dc30e",
+  "inner_stop_fraction": 0.15,
+  "logistic": {
+    "C": 1.0,
+    "max_iter": 1000,
+    "solver": "lbfgs"
+  },
+  "overview_sha256": "9953e825565d5278d2f65082e425be42d9a53b453fe84b35903bd9fc7ca4660b",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "pyarrow": "19.0.1",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.17.1",
+    "xgboost": "2.1.4"
+  },
+  "paired_auc": {
+    "hi": 0.0387782682424123,
+    "lo": 0.03293872462891693,
+    "xgb_minus_logreg": 0.035947655367364106
+  },
+  "python": "3.11.9",
+  "score_definition": "dummy constant, logistic and XGB raw margins; fractional inclusion of score ties",
+  "seed": 42,
+  "xgb": {
+    "colsample_bytree": 0.8,
+    "eval_metric": "logloss",
+    "learning_rate": 0.05,
+    "max_depth": 5,
+    "min_child_weight": 5,
+    "n_estimators": 2000,
+    "n_jobs": 4,
+    "reg_lambda": 1,
+    "subsample": 0.8,
+    "tree_method": "hist"
+  }
+}

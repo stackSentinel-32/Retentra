@@ -1,0 +1,172 @@
+column,value,n,possible_sentinel
+new_cell,U,66914,True
+new_cell,Y,19301,False
+new_cell,N,13785,False
+crclscod,AA,36509,False
+crclscod,A,16996,False
+crclscod,BA,12667,False
+crclscod,CA,8334,False
+crclscod,EA,6419,False
+crclscod,B,4110,False
+crclscod,DA,3669,False
+crclscod,ZA,3493,False
+crclscod,C,1456,False
+crclscod,A2,861,False
+crclscod,E4,833,False
+crclscod,U,480,True
+crclscod,E,339,False
+crclscod,D4,301,False
+crclscod,GA,281,False
+crclscod,Z4,253,False
+crclscod,D,247,False
+crclscod,I,243,False
+crclscod,G,241,False
+crclscod,JF,194,False
+crclscod,Z,191,False
+crclscod,J,190,False
+crclscod,CY,190,False
+crclscod,C2,180,False
+crclscod,M,169,False
+crclscod,ZY,119,False
+crclscod,D5,114,False
+crclscod,B2,109,False
+crclscod,K,106,False
+crclscod,W,97,False
+crclscod,C5,81,False
+crclscod,V1,70,False
+crclscod,U1,66,False
+crclscod,EM,57,False
+crclscod,Z5,56,False
+crclscod,Y,54,False
+crclscod,EC,48,False
+crclscod,GY,34,False
+crclscod,O,25,False
+crclscod,CC,25,False
+crclscod,E2,21,False
+crclscod,IF,14,False
+crclscod,Z1,12,False
+crclscod,H,9,False
+crclscod,L,6,False
+crclscod,P1,6,False
+crclscod,D2,5,False
+crclscod,TP,5,False
+crclscod,Z2,5,False
+crclscod,EF,4,False
+crclscod,A3,3,False
+crclscod,S,1,False
+crclscod,V,1,False
+crclscod,ZF,1,False
+asl_flag,N,86064,False
+asl_flag,Y,13936,False
+prizm_social_one,S,32097,False
+prizm_social_one,U,23613,True
+prizm_social_one,C,17018,False
+prizm_social_one,T,14989,False
+prizm_social_one,,7388,False
+prizm_social_one,R,4895,False
+area,NEW YORK CITY AREA,11098,False
+area,LOS ANGELES AREA,6636,False
+area,DC/MARYLAND/VIRGINIA AREA,6567,False
+area,MIDWEST AREA,6346,False
+area,SOUTHWEST AREA,6187,False
+area,ATLANTIC SOUTH AREA,6132,False
+area,CALIFORNIA NORTH AREA,5913,False
+area,NEW ENGLAND AREA,5452,False
+area,DALLAS AREA,5426,False
+area,CHICAGO AREA,5141,False
+area,GREAT LAKES AREA,4649,False
+area,OHIO AREA,4580,False
+area,NORTH FLORIDA AREA,4350,False
+area,HOUSTON AREA,4341,False
+area,NORTHWEST/ROCKY MOUNTAIN AREA,4328,False
+area,CENTRAL/SOUTH TEXAS AREA,4299,False
+area,SOUTH FLORIDA AREA,3332,False
+area,TENNESSEE AREA,2737,False
+area,PHILADELPHIA AREA,2446,False
+area,,40,False
+dualband,Y,72265,False
+dualband,N,23196,False
+dualband,T,4316,False
+dualband,U,222,True
+dualband,,1,False
+refurb_new,N,85593,False
+refurb_new,R,14406,False
+refurb_new,,1,False
+hnd_webcap,WCMB,75733,False
+hnd_webcap,WC,13843,False
+hnd_webcap,,10189,False
+hnd_webcap,UNKW,235,False
+ownrent,O,64284,False
+ownrent,,33706,False
+ownrent,R,2010,False
+dwlltype,S,48759,False
+dwlltype,,31909,False
+dwlltype,M,19332,False
+marital,U,37333,True
+marital,M,31052,False
+marital,S,17627,False
+marital,B,7116,False
+marital,A,5140,False
+marital,,1732,False
+infobase,M,77697,False
+infobase,,22079,False
+infobase,N,224,False
+HHstatin,C,39124,False
+HHstatin,,37923,False
+HHstatin,I,12352,False
+HHstatin,A,4666,False
+HHstatin,B,3246,False
+HHstatin,G,1766,False
+HHstatin,H,923,False
+dwllsize,A,47205,False
+dwllsize,,38308,False
+dwllsize,B,5205,False
+dwllsize,C,1497,False
+dwllsize,J,1430,False
+dwllsize,O,1172,False
+dwllsize,N,1000,False
+dwllsize,D,747,False
+dwllsize,K,661,False
+dwllsize,E,543,False
+dwllsize,L,512,False
+dwllsize,F,410,False
+dwllsize,M,375,False
+dwllsize,G,365,False
+dwllsize,H,302,False
+dwllsize,I,268,False
+ethnic,N,33389,False
+ethnic,H,13623,False
+ethnic,S,12747,False
+ethnic,U,10945,True
+ethnic,G,5914,False
+ethnic,Z,4425,False
+ethnic,O,4198,False
+ethnic,I,3811,False
+ethnic,J,2838,False
+ethnic,F,2127,False
+ethnic,,1732,False
+ethnic,B,1374,False
+ethnic,R,1046,False
+ethnic,D,866,False
+ethnic,P,486,False
+ethnic,C,244,False
+ethnic,M,149,False
+ethnic,X,86,False
+kid0_2,U,94256,True
+kid0_2,Y,4012,False
+kid0_2,,1732,False
+kid3_5,U,93572,True
+kid3_5,Y,4696,False
+kid3_5,,1732,False
+kid6_10,U,90195,True
+kid6_10,Y,8073,False
+kid6_10,,1732,False
+kid11_15,U,89454,True
+kid11_15,Y,8814,False
+kid11_15,,1732,False
+kid16_17,U,88304,True
+kid16_17,Y,9964,False
+kid16_17,,1732,False
+creditcd,Y,67234,False
+creditcd,N,31034,False
+creditcd,,1732,False
