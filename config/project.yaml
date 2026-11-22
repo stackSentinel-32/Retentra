@@ -1,0 +1,143 @@
+project:
+  name: company_a_poc
+  seed: 42
+paths:
+  raw_dir: data/raw
+  client_file: Client.csv
+  record_file: Record.csv
+  processed_dir: data/processed
+  figures_dir: reports/figures
+  tables_dir: reports/tables
+  metrics_dir: reports/metrics
+  models_dir: models
+data:
+  id_col: Customer_ID
+  expected_rows: 100000
+split:
+  holdout_size: 0.2
+  holdout_file: data/processed/holdout_ids.json
+  cv_folds: 5
+  folds_file: data/processed/cv_folds.json
+target:
+  column: churn
+  task: binary_classification
+  positive_label: 1
+sampling:
+  sample_base_rate: 0.4956
+  population_base_rate:
+    low: 0.009
+    base: 0.018
+    high: 0.027
+features:
+  exclude_always:
+  - Customer_ID
+  exclude_fairness:
+  - ethnic
+  # Outcome plus C6 exclusions pending observation-date availability evidence.
+  exclude_leakage:
+  - uniqsubs
+  - actvsubs
+  - new_cell
+  - crclscod
+  - asl_flag
+  - totcalls
+  - totmou
+  - totrev
+  - adjrev
+  - adjmou
+  - adjqty
+  - avgrev
+  - avgmou
+  - avgqty
+  - prizm_social_one
+  - area
+  - dualband
+  - refurb_new
+  - phones
+  - models
+  - hnd_webcap
+  - truck
+  - rv
+  - ownrent
+  - lor
+  - dwlltype
+  - marital
+  - adults
+  - infobase
+  - income
+  - numbcars
+  - HHstatin
+  - dwllsize
+  - forgntvl
+  - kid0_2
+  - kid3_5
+  - kid6_10
+  - kid11_15
+  - kid16_17
+  - creditcd
+  - rev_Mean
+  - mou_Mean
+  - totmrc_Mean
+  - da_Mean
+  - ovrmou_Mean
+  - ovrrev_Mean
+  - vceovr_Mean
+  - datovr_Mean
+  - roam_Mean
+  - change_mou
+  - change_rev
+  - drop_vce_Mean
+  - drop_dat_Mean
+  - blck_vce_Mean
+  - blck_dat_Mean
+  - unan_vce_Mean
+  - unan_dat_Mean
+  - plcd_vce_Mean
+  - plcd_dat_Mean
+  - recv_vce_Mean
+  - recv_sms_Mean
+  - comp_vce_Mean
+  - comp_dat_Mean
+  - custcare_Mean
+  - ccrndmou_Mean
+  - cc_mou_Mean
+  - inonemin_Mean
+  - threeway_Mean
+  - mou_cvce_Mean
+  - mou_cdat_Mean
+  - mou_rvce_Mean
+  - owylis_vce_Mean
+  - mouowylisv_Mean
+  - iwylis_vce_Mean
+  - mouiwylisv_Mean
+  - peak_vce_Mean
+  - peak_dat_Mean
+  - mou_peav_Mean
+  - mou_pead_Mean
+  - opk_vce_Mean
+  - opk_dat_Mean
+  - mou_opkv_Mean
+  - mou_opkd_Mean
+  - drop_blk_Mean
+  - attempt_Mean
+  - complete_Mean
+  - callfwdv_Mean
+  - callwait_Mean
+  - churn
+calibration:
+  methods:
+  - none
+  - platt
+  - isotonic
+  slope_band:
+  - 0.9
+  - 1.1
+  max_abs_intercept: 0.1
+  fallback: decile_binning
+policy:
+  file: models/policy.json
+  depth_grid:
+    min: 0.01
+    max: 0.3
+    step: 0.01
+finance: {}

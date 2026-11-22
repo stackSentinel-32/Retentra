@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "telecom_poc"
+version = "0.1.0"
+description = "Company A Telecom Churn PoC – GCI World 2026"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.0,<3.0",
+    "numpy>=1.24,<2.0",
+    "pyarrow==19.0.1",
+    "scikit-learn>=1.3,<2.0",
+    "xgboost>=2.0,<3.0",
+    "statsmodels>=0.14",
+    "scipy>=1.11",
+    "shap>=0.44",
+    "matplotlib>=3.7",
+    "pyyaml>=6.0",
+    "joblib>=1.3",
+    "nbformat>=5.9",
+    "nbconvert>=7.7",
+    "ipykernel>=6.25",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
