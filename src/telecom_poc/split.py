@@ -124,7 +124,7 @@ def load_partition(
     allow_test:
         Must be *True* to load the test partition. When *True*, the
         function also checks that models/policy.json exists and its
-        SHA-256 matches the APPROVED_POLICY_SHA256 line in
+        SHA-256 matches the automated M5 freeze record in
         reports/decisions.md.
 
     Returns
@@ -149,9 +149,10 @@ def load_partition(
         if not allow_test:
             raise PermissionError(
                 "Test partition is locked. Pass allow_test=True and ensure "
-                "models/policy.json is approved in reports/decisions.md."
+                "use the guarded M5 evaluation workflow."
             )
-        _verify_policy_approval(cfg)
+        from telecom_poc.test_once import consume_access
+        consume_access(cfg)
 
     holdout_path = Path(cfg["split"]["holdout_file"])
     if not holdout_path.exists():
@@ -180,47 +181,3 @@ def load_partition(
     if not frame[id_col].isin(ids).eq(name == "test").all():
         raise RuntimeError("Partition contains an ID outside the requested membership.")
     return frame.reset_index(drop=True)
-
-
-def _verify_policy_approval(cfg: dict[str, Any]) -> None:
-    """Verify that models/policy.json is approved in reports/decisions.md.
-
-    Raises
-    ------
-    PermissionError
-        If policy.json is missing, or no APPROVED_POLICY_SHA256 line is
-        found, or the hashes do not match.
-    """
-    import hashlib
-
-    policy_path = Path(cfg["policy"]["file"])
-    if not policy_path.exists():
-        raise PermissionError(
-            "Test partition locked: models/policy.json does not exist."
-        )
-
-    policy_sha = hashlib.sha256(policy_path.read_bytes()).hexdigest()
-
-    decisions_path = Path("reports") / "decisions.md"
-    if not decisions_path.exists():
-        raise PermissionError(
-            "Test partition locked: reports/decisions.md not found."
-        )
-
-    approved_hash: str | None = None
-    for line in decisions_path.read_text(encoding="utf-8").splitlines():
-        if line.strip().startswith("APPROVED_POLICY_SHA256:"):
-            approved_hash = line.split(":", 1)[1].strip()
-            break
-
-    if approved_hash is None:
-        raise PermissionError(
-            "Test partition locked: no APPROVED_POLICY_SHA256 line in "
-            "reports/decisions.md."
-        )
-
-    if policy_sha != approved_hash:
-        raise PermissionError(
-            f"Test partition locked: policy hash mismatch. "
-            f"policy.json SHA-256={policy_sha}, approved={approved_hash}."
-        )
