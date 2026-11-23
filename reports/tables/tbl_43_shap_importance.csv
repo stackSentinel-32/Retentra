@@ -1,0 +1,15 @@
+feature,mean_abs_shap_margin,theme
+eqpdays,0.2288068941,Device
+months,0.1637520084,Tenure
+hnd_price,0.1149847266,Device
+usage_trend_3v6,0.1133457894,Usage
+avg3rev,0.08051124027,Revenue
+avg6qty,0.08014414444,Usage
+dev_age_vs_tenure,0.05982855813,Device
+avg6mou,0.04213765123,Usage
+avg3mou,0.03638255066,Usage
+avg6rev,0.03276447716,Revenue
+avg3qty,0.02766874052,Usage
+contract_window,0.02541748776,Tenure
+equipment_age_invalid,0,Device
+history6_missing,0,History availability

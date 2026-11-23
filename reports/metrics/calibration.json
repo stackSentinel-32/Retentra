@@ -1,0 +1,198 @@
+{
+  "criteria": {
+    "fallback": "decile_binning",
+    "max_abs_intercept": 0.1,
+    "methods": [
+      "none",
+      "platt",
+      "isotonic"
+    ],
+    "slope_band": [
+      0.9,
+      1.1
+    ]
+  },
+  "diagnostics": [
+    {
+      "brier": 0.23304184806914044,
+      "intercept": -0.00037785831119614986,
+      "method": "none",
+      "observed": 0.495625,
+      "passed": true,
+      "pi": 0.495625,
+      "predicted": 0.4957469113896368,
+      "scale": "sample",
+      "slope": 1.0171967561678752
+    },
+    {
+      "brier": 0.008895250650238277,
+      "intercept": 0.0015289796355274063,
+      "method": "none",
+      "observed": 0.009000000000000001,
+      "passed": true,
+      "pi": 0.009,
+      "predicted": 0.009001529750964105,
+      "scale": "low",
+      "slope": 1.0003726612728685
+    },
+    {
+      "brier": 0.01758328154638421,
+      "intercept": 0.004008529351753366,
+      "method": "none",
+      "observed": 0.018,
+      "passed": true,
+      "pi": 0.018,
+      "predicted": 0.01800183550529055,
+      "scale": "base",
+      "slope": 1.0010640614572262
+    },
+    {
+      "brier": 0.026067386230188783,
+      "intercept": 0.0058771941502786225,
+      "method": "none",
+      "observed": 0.026999999999999996,
+      "passed": true,
+      "pi": 0.027,
+      "predicted": 0.027001167895353253,
+      "scale": "high",
+      "slope": 1.0017146503730243
+    },
+    {
+      "brier": 0.2330401473271826,
+      "intercept": -1.546868917676192e-05,
+      "method": "platt",
+      "observed": 0.495625,
+      "passed": true,
+      "pi": 0.495625,
+      "predicted": 0.4956282870076886,
+      "scale": "sample",
+      "slope": 0.9998429197171418
+    },
+    {
+      "brier": 0.00889531056416723,
+      "intercept": -0.07740069029250277,
+      "method": "platt",
+      "observed": 0.009000000000000001,
+      "passed": true,
+      "pi": 0.009,
+      "predicted": 0.009017002159474001,
+      "scale": "low",
+      "slope": 0.9834464956743177
+    },
+    {
+      "brier": 0.01758348823681586,
+      "intercept": -0.0631228905392734,
+      "method": "platt",
+      "observed": 0.018,
+      "passed": true,
+      "pi": 0.018,
+      "predicted": 0.018031402578822815,
+      "scale": "base",
+      "slope": 0.9841155320431209
+    },
+    {
+      "brier": 0.02606778983115101,
+      "intercept": -0.05429913755080019,
+      "method": "platt",
+      "observed": 0.026999999999999996,
+      "passed": true,
+      "pi": 0.027,
+      "predicted": 0.027043544270815064,
+      "scale": "high",
+      "slope": 0.9847455095246025
+    },
+    {
+      "brier": 0.23309112144203709,
+      "intercept": -0.00011018208720481962,
+      "method": "isotonic",
+      "observed": 0.495625,
+      "passed": true,
+      "pi": 0.495625,
+      "predicted": 0.4956146398129016,
+      "scale": "sample",
+      "slope": 0.9745994979418349
+    },
+    {
+      "brier": 0.008919135637613436,
+      "intercept": -1.1714329610883478,
+      "method": "isotonic",
+      "observed": 0.009000000000000001,
+      "passed": false,
+      "pi": 0.009,
+      "predicted": 0.009048344250083596,
+      "scale": "low",
+      "slope": 0.7460041236978749
+    },
+    {
+      "brier": 0.017607278426372202,
+      "intercept": -0.5376576761670028,
+      "method": "isotonic",
+      "observed": 0.018,
+      "passed": false,
+      "pi": 0.018,
+      "predicted": 0.018069066156002296,
+      "scale": "base",
+      "slope": 0.8622755041665535
+    },
+    {
+      "brier": 0.026092140328355964,
+      "intercept": -0.3463317811947278,
+      "method": "isotonic",
+      "observed": 0.026999999999999996,
+      "passed": false,
+      "pi": 0.027,
+      "predicted": 0.027087354455249166,
+      "scale": "high",
+      "slope": 0.900829193761781
+    },
+    {
+      "brier": 0.2334905986290759,
+      "intercept": -5.721474840278804e-05,
+      "method": "decile_binning",
+      "observed": 0.495625,
+      "passed": true,
+      "pi": 0.495625,
+      "predicted": 0.4956364689111077,
+      "scale": "sample",
+      "slope": 0.9985287368517006
+    },
+    {
+      "brier": 0.008897030377897484,
+      "intercept": -0.009176009700396726,
+      "method": "decile_binning",
+      "observed": 0.009000000000000001,
+      "passed": true,
+      "pi": 0.009,
+      "predicted": 0.009002457454914656,
+      "scale": "low",
+      "slope": 0.998052124438877
+    },
+    {
+      "brier": 0.01759003673555558,
+      "intercept": -0.007753102824827532,
+      "method": "decile_binning",
+      "observed": 0.018,
+      "passed": true,
+      "pi": 0.018,
+      "predicted": 0.0180047501965977,
+      "scale": "base",
+      "slope": 0.9980659532384131
+    },
+    {
+      "brier": 0.026081804509784798,
+      "intercept": -0.006902881030550824,
+      "method": "decile_binning",
+      "observed": 0.026999999999999996,
+      "passed": true,
+      "pi": 0.027,
+      "predicted": 0.027006886054064684,
+      "scale": "high",
+      "slope": 0.9980794982323408
+    }
+  ],
+  "folds": 5,
+  "limitations": "Weighted population diagnostics simulate assumed class priors using sample outcomes. They do not validate contemporary prevalence. Base-model OOF fits overlap across folds.",
+  "method": "none",
+  "rho": 0.495625,
+  "selection": "Require configured joint slope and intercept bounds on sample and all population scenarios; minimize mean scenario Brier among passing methods; otherwise use cross-fitted score-decile rates."
+}

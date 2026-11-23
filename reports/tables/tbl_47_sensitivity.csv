@@ -1,0 +1,20 @@
+changed_input,value,profit_usd
+incentive USD,5,16726.60433
+incentive USD,15,10393.57293
+incentive USD,30,894.025827
+fixed campaign USD,0,12893.57293
+fixed campaign USD,2500,10393.57293
+fixed campaign USD,10000,2893.572928
+contribution margin fraction,0.2,-6802.987087
+contribution margin fraction,0.4,10393.57293
+contribution margin fraction,0.6,27590.13294
+incremental save fraction,0.15,-6428.326761
+incremental save fraction,0.3,10393.57293
+incremental save fraction,0.45,27215.47262
+loyal claim fraction,0,19143.79938
+loyal claim fraction,0.1,10393.57293
+loyal claim fraction,0.3,-7106.879971
+loyal claim fraction,1,-68358.46512
+population prevalence,0.009,-6494.711989
+population prevalence,0.018,10393.57293
+population prevalence,0.027,27167.40603

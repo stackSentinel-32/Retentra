@@ -89,5 +89,15 @@ The official Company A Dataset Overview confirms churn 31-60 days after observat
 
 ## Policy approval
 
-*(No policy proposed yet. M4 will write: PROPOSED_POLICY_SHA256: <hash>)*
+The M4 development freeze and its proposed hash are recorded below.
 *(Human approves by adding: APPROVED_POLICY_SHA256: <hash>)*
+
+## M4 development policy freeze (2026-11-23)
+
+xgb selected from paired OOF discrimination and top-decile capture. Cross-fitted calibration selected none. Base scenario selects risk_value, 6% population depth, conditional offer. Model-estimated one-campaign net contribution is USD 10,393.57 per 100,000 subscribers at assumed pi=0.018. Policy and calibrator hashes, financial assumptions and deployment instructions are in models/policy.json. The freeze records a technical selection for experimental validation.
+
+PROPOSED_POLICY_SHA256: f5228cb21877e6c26e36944bc553d70ef41472ce98bc44038c5dcc1bdf70ee75
+
+## M5 automated freeze verification
+
+FROZEN_POLICY_SHA256: f5228cb21877e6c26e36944bc553d70ef41472ce98bc44038c5dcc1bdf70ee75
